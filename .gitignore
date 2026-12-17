@@ -1,0 +1,19 @@
+node_modules/
+.vscode/
+.env
+.env.*
+!.env.example
+
+# Ignores development broadcast logs
+!packages/contracts/broadcast
+packages/contracts/broadcast/*/31337/
+packages/contracts/broadcast/**/dry-run/
+
+# Indexer
+packages/indexer/.env.*
+packages/indexer/node_modules/
+
+# Contracts (Foundry)
+packages/contracts/cache/
+packages/contracts/out/
+packages/indexer/dist/
